@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 360" width="880" height="360" role="img" aria-label="One method call, estimateServiceCapacity, gives a different answer for each product category">
+  <title>One method call, four different answers</title>
+  <defs>
+    <style>
+      .hd      { font: 700 22px -apple-system,'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif; fill: #e6edf3; }
+      .sub     { font: 14px -apple-system,'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif; fill: #8b949e; }
+      .call    { font: 600 16px 'DejaVu Sans Mono','SFMono-Regular',Menlo,Consolas,'Liberation Mono','Courier New',monospace; fill: #e6edf3; }
+      .cls     { font: 700 14px -apple-system,'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif; fill: #e6edf3; }
+      .id      { font: 12px 'DejaVu Sans Mono','SFMono-Regular',Menlo,Consolas,'Liberation Mono','Courier New',monospace; fill: #8b949e; }
+      .formula { font: 14px 'DejaVu Sans Mono','SFMono-Regular',Menlo,Consolas,'Liberation Mono','Courier New',monospace; fill: #c9d1d9; }
+      .result  { font: 700 16px 'DejaVu Sans Mono','SFMono-Regular',Menlo,Consolas,'Liberation Mono','Courier New',monospace; }
+      .note    { font: 600 15px -apple-system,'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif; fill: #7ee787; }
+    </style>
+  </defs>
+  <rect x="1" y="1" width="878" height="358" rx="16" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
+  <text x="32" y="46" class="hd">One method call, four different answers</text>
+  <text x="32" y="70" class="sub">Polymorphism: every product answers estimateServiceCapacity() in its own way</text>
+  <rect x="32" y="149" width="280" height="68" rx="12" fill="#161b22" stroke="#58a6ff" stroke-width="2.5">
+    <animate attributeName="stroke-opacity" values="1;0.35;1" dur="2.4s" repeatCount="indefinite"/>
+  </rect>
+  <text x="172" y="177" text-anchor="middle" class="call">product.</text>
+  <text x="172" y="199" text-anchor="middle" class="call">estimateServiceCapacity()</text>
+
+  <path d="M312 183 C 340 183, 340 96, 372 96" fill="none" stroke="#58a6ff" stroke-width="2" stroke-dasharray="140" stroke-dashoffset="140" opacity="0.9">
+    <animate attributeName="stroke-dashoffset" dur="14.0s" repeatCount="indefinite" keyTimes="0;0.11429;0.15714;0.82857;0.88571;1" values="140;140;0;0;140;140"/>
+  </path>
+  <g opacity="0">
+    <animate attributeName="opacity" dur="14.0s" repeatCount="indefinite" keyTimes="0;0.11429;0.15714;0.82857;0.88571;1" values="0;0;1;1;0;0"/>
+    <rect x="372" y="74" width="150" height="44" rx="10" fill="#161b22" stroke="#58a6ff" stroke-width="2"/>
+    <text x="447" y="94" text-anchor="middle" class="cls">Detergent</text>
+    <text x="447" y="110" text-anchor="middle" class="id">DET-002</text>
+    <text x="546" y="93" class="formula">30 x 20 loads per unit</text>
+    <text x="546" y="113" class="result" fill="#58a6ff">= 600 loads</text>
+  </g>
+  <path d="M312 183 C 340 183, 340 154, 372 154" fill="none" stroke="#7ee787" stroke-width="2" stroke-dasharray="140" stroke-dashoffset="140" opacity="0.9">
+    <animate attributeName="stroke-dashoffset" dur="14.0s" repeatCount="indefinite" keyTimes="0;0.23571;0.27857;0.82857;0.88571;1" values="140;140;0;0;140;140"/>
+  </path>
+  <g opacity="0">
+    <animate attributeName="opacity" dur="14.0s" repeatCount="indefinite" keyTimes="0;0.23571;0.27857;0.82857;0.88571;1" values="0;0;1;1;0;0"/>
+    <rect x="372" y="132" width="150" height="44" rx="10" fill="#161b22" stroke="#7ee787" stroke-width="2"/>
+    <text x="447" y="152" text-anchor="middle" class="cls">FabricSoftener</text>
+    <text x="447" y="168" text-anchor="middle" class="id">SOF-001</text>
+    <text x="546" y="151" class="formula">25 x 1000 ml / 30 ml</text>
+    <text x="546" y="171" class="result" fill="#7ee787">= 833 loads</text>
+  </g>
+  <path d="M312 183 C 340 183, 340 212, 372 212" fill="none" stroke="#e3b341" stroke-width="2" stroke-dasharray="140" stroke-dashoffset="140" opacity="0.9">
+    <animate attributeName="stroke-dashoffset" dur="14.0s" repeatCount="indefinite" keyTimes="0;0.35714;0.4;0.82857;0.88571;1" values="140;140;0;0;140;140"/>
+  </path>
+  <g opacity="0">
+    <animate attributeName="opacity" dur="14.0s" repeatCount="indefinite" keyTimes="0;0.35714;0.4;0.82857;0.88571;1" values="0;0;1;1;0;0"/>
+    <rect x="372" y="190" width="150" height="44" rx="10" fill="#161b22" stroke="#e3b341" stroke-width="2"/>
+    <text x="447" y="210" text-anchor="middle" class="cls">Packaging</text>
+    <text x="447" y="226" text-anchor="middle" class="id">PKG-001</text>
+    <text x="546" y="209" class="formula">12 x 100 pieces per pack</text>
+    <text x="546" y="229" class="result" fill="#e3b341">= 1200 pieces</text>
+  </g>
+  <path d="M312 183 C 340 183, 340 270, 372 270" fill="none" stroke="#d2a8ff" stroke-width="2" stroke-dasharray="140" stroke-dashoffset="140" opacity="0.9">
+    <animate attributeName="stroke-dashoffset" dur="14.0s" repeatCount="indefinite" keyTimes="0;0.47857;0.52143;0.82857;0.88571;1" values="140;140;0;0;140;140"/>
+  </path>
+  <g opacity="0">
+    <animate attributeName="opacity" dur="14.0s" repeatCount="indefinite" keyTimes="0;0.47857;0.52143;0.82857;0.88571;1" values="0;0;1;1;0;0"/>
+    <rect x="372" y="248" width="150" height="44" rx="10" fill="#161b22" stroke="#d2a8ff" stroke-width="2"/>
+    <text x="447" y="268" text-anchor="middle" class="cls">StainRemover</text>
+    <text x="447" y="284" text-anchor="middle" class="id">STN-002</text>
+    <text x="546" y="267" class="formula">9 x 20 treatments</text>
+    <text x="546" y="287" class="result" fill="#d2a8ff">= 180 treatments</text>
+  </g>
+  <text x="440" y="334" text-anchor="middle" class="note" opacity="0">No instanceof and no category checks: each object answers for itself.
+    <animate attributeName="opacity" dur="14.0s" repeatCount="indefinite" keyTimes="0;0.65714;0.7;0.82857;0.88571;1" values="0;0;1;1;0;0"/>
+  </text>
+</svg>

@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 230" width="880" height="230" role="img" aria-label="Huss Huss Laundrymat - Inventory Management System">
+  <title>Huss Huss Laundrymat - Inventory Management System</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1117"/><stop offset="1" stop-color="#161b22"/></linearGradient>
+    <linearGradient id="ttl" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#58a6ff"/><stop offset="1" stop-color="#7ee787"/></linearGradient>
+    <clipPath id="drum"><circle cx="0" cy="0" r="31"/></clipPath>
+    <style>
+      .title { font: 800 40px -apple-system,'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif; fill: url(#ttl); letter-spacing: 2px; }
+      .sub   { font: 500 20px -apple-system,'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif; fill: #8b949e; letter-spacing: 1px; }
+      .type  { font: 15px 'DejaVu Sans Mono','SFMono-Regular',Menlo,Consolas,'Liberation Mono','Courier New',monospace; fill: #e6edf3; }
+      .prompt{ font: 15px 'DejaVu Sans Mono','SFMono-Regular',Menlo,Consolas,'Liberation Mono','Courier New',monospace; fill: #7ee787; }
+    </style>
+  </defs>
+  <rect x="1" y="1" width="878" height="228" rx="16" fill="url(#bg)" stroke="#30363d" stroke-width="2"/>
+  <circle cx="560" cy="250" r="9" fill="none" stroke="#58a6ff" stroke-width="1.5" opacity="0.0">
+    <animate attributeName="cy" from="250" to="-20" dur="9.0s" begin="-1s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;0.35;0.35;0" keyTimes="0;0.15;0.8;1" dur="9.0s" begin="-1s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="640" cy="250" r="6" fill="none" stroke="#58a6ff" stroke-width="1.5" opacity="0.0">
+    <animate attributeName="cy" from="250" to="-20" dur="7.0s" begin="-4s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;0.35;0.35;0" keyTimes="0;0.15;0.8;1" dur="7.0s" begin="-4s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="720" cy="250" r="11" fill="none" stroke="#58a6ff" stroke-width="1.5" opacity="0.0">
+    <animate attributeName="cy" from="250" to="-20" dur="11.0s" begin="-6s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;0.35;0.35;0" keyTimes="0;0.15;0.8;1" dur="11.0s" begin="-6s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="790" cy="250" r="7" fill="none" stroke="#58a6ff" stroke-width="1.5" opacity="0.0">
+    <animate attributeName="cy" from="250" to="-20" dur="8.0s" begin="-2s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;0.35;0.35;0" keyTimes="0;0.15;0.8;1" dur="8.0s" begin="-2s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="845" cy="250" r="5" fill="none" stroke="#58a6ff" stroke-width="1.5" opacity="0.0">
+    <animate attributeName="cy" from="250" to="-20" dur="6.0s" begin="-5s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;0.35;0.35;0" keyTimes="0;0.15;0.8;1" dur="6.0s" begin="-5s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="610" cy="250" r="5" fill="none" stroke="#58a6ff" stroke-width="1.5" opacity="0.0">
+    <animate attributeName="cy" from="250" to="-20" dur="6.5s" begin="-3s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;0.35;0.35;0" keyTimes="0;0.15;0.8;1" dur="6.5s" begin="-3s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="690" cy="250" r="8" fill="none" stroke="#58a6ff" stroke-width="1.5" opacity="0.0">
+    <animate attributeName="cy" from="250" to="-20" dur="9.5s" begin="-8s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;0.35;0.35;0" keyTimes="0;0.15;0.8;1" dur="9.5s" begin="-8s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="760" cy="250" r="5" fill="none" stroke="#58a6ff" stroke-width="1.5" opacity="0.0">
+    <animate attributeName="cy" from="250" to="-20" dur="7.5s" begin="-7s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;0.35;0.35;0" keyTimes="0;0.15;0.8;1" dur="7.5s" begin="-7s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="520" cy="250" r="6" fill="none" stroke="#58a6ff" stroke-width="1.5" opacity="0.0">
+    <animate attributeName="cy" from="250" to="-20" dur="10.0s" begin="-9s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;0.35;0.35;0" keyTimes="0;0.15;0.8;1" dur="10.0s" begin="-9s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="830" cy="250" r="9" fill="none" stroke="#58a6ff" stroke-width="1.5" opacity="0.0">
+    <animate attributeName="cy" from="250" to="-20" dur="12.0s" begin="-10s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;0.35;0.35;0" keyTimes="0;0.15;0.8;1" dur="12.0s" begin="-10s" repeatCount="indefinite"/>
+  </circle>
+  <g transform="translate(100 108)">
+    <circle r="52" fill="#0d1117" stroke="#58a6ff" stroke-width="4"/>
+    <circle r="43" fill="none" stroke="#30363d" stroke-width="2"/>
+    <circle r="36" fill="none" stroke="#7ee787" stroke-width="2.5" stroke-dasharray="9 9" opacity="0.8">
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="7s" repeatCount="indefinite"/>
+    </circle>
+    <g clip-path="url(#drum)">
+      <path d="M-90 0 q10 -7 20 0 t20 0 q10 -7 20 0 t20 0 q10 -7 20 0 t20 0 q10 -7 20 0 t20 0 q10 -7 20 0 t20 0 q10 -7 20 0 t20 0 q10 -7 20 0 t20 0 q10 -7 20 0 t20 0 q10 -7 20 0 t20 0 V80 H-90 Z" fill="#58a6ff" opacity="0.4" transform="translate(0 8)">
+        <animateTransform attributeName="transform" type="translate" values="0 8;40 8" dur="2s" repeatCount="indefinite"/>
+      </path>
+      <circle cx="-12" cy="30" r="4" fill="none" stroke="#e6edf3" stroke-width="1.2" opacity="0.8">
+        <animate attributeName="cy" from="30" to="-20" dur="3.2s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="10" cy="30" r="3" fill="none" stroke="#e6edf3" stroke-width="1.2" opacity="0.8">
+        <animate attributeName="cy" from="30" to="-20" dur="2.4s" begin="-1s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="2" cy="30" r="2.5" fill="none" stroke="#e6edf3" stroke-width="1.2" opacity="0.8">
+        <animate attributeName="cy" from="30" to="-20" dur="2.9s" begin="-2s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+    <path d="M-40 -22 A46 46 0 0 1 -16 -42" fill="none" stroke="#e6edf3" stroke-width="3" stroke-linecap="round" opacity="0.55"/>
+  </g>
+  <text x="196" y="88" class="title" opacity="0">HUSS HUSS LAUNDRYMAT
+    <animate attributeName="opacity" from="0" to="1" dur="1.2s" fill="freeze"/>
+  </text>
+  <text x="198" y="122" class="sub" opacity="0">INVENTORY MANAGEMENT SYSTEM
+    <animate attributeName="opacity" from="0" to="1" dur="1.2s" begin="0.5s" fill="freeze"/>
+  </text>
+  <text x="172" y="178" class="prompt">&gt;</text>
+
+  <clipPath id="clip0"><rect x="196" y="160" height="26" width="0">
+    <animate attributeName="width" dur="24.0s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.00187;0.00375;0.00563;0.0075;0.00937;0.01125;0.01312;0.015;0.01687;0.01875;0.02063;0.0225;0.02437;0.02625;0.02812;0.03;0.03188;0.03375;0.03562;0.0375;0.03938;0.04125;0.04312;0.045;0.04688;0.04875;0.05062;0.0525;0.05437;0.05625;0.05813;0.06;0.06187;0.06375;0.06563;0.0675;0.06938;0.07125;0.07312;0.075;0.07687;0.07875;0.08062;0.0825;0.08437;0.08625;0.08812;0.09;0.09187;0.09375;0.09563;0.0975;0.09937;0.10125;0.10313;0.105;0.10687;0.23542;0.25;1" values="0;9;18;27;36;45;54;63;72;81;90;99;108;117;126;135;144;153;162;171;180;189;198;207;216;225;234;243;252;261;270;279;288;297;306;315;324;333;342;351;360;369;378;387;396;405;414;423;432;441;450;459;468;477;486;495;504;513;513;0;0"/>
+  </rect></clipPath>
+  <g opacity="0">
+    <animate attributeName="opacity" dur="24.0s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.25;1" values="1;0;0"/>
+    <text x="196" y="178" class="type" clip-path="url(#clip0)" textLength="513.0" lengthAdjust="spacingAndGlyphs">Track detergents, softeners, packaging and stain removers</text>
+    <rect y="163" width="9.0" height="20" fill="#58a6ff">
+      <animate attributeName="x" dur="24.0s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.00187;0.00375;0.00563;0.0075;0.00937;0.01125;0.01312;0.015;0.01687;0.01875;0.02063;0.0225;0.02437;0.02625;0.02812;0.03;0.03188;0.03375;0.03562;0.0375;0.03938;0.04125;0.04312;0.045;0.04688;0.04875;0.05062;0.0525;0.05437;0.05625;0.05813;0.06;0.06187;0.06375;0.06563;0.0675;0.06938;0.07125;0.07312;0.075;0.07687;0.07875;0.08062;0.0825;0.08437;0.08625;0.08812;0.09;0.09187;0.09375;0.09563;0.0975;0.09937;0.10125;0.10313;0.105;0.10687;0.23542;0.25;1" values="196;205;214;223;232;241;250;259;268;277;286;295;304;313;322;331;340;349;358;367;376;385;394;403;412;421;430;439;448;457;466;475;484;493;502;511;520;529;538;547;556;565;574;583;592;601;610;619;628;637;646;655;664;673;682;691;700;709;709;196;196"/>
+      <animate attributeName="opacity" dur="0.9s" repeatCount="indefinite" values="1;1;0;0" keyTimes="0;0.5;0.5;1" calcMode="discrete"/>
+    </rect>
+  </g>
+  <clipPath id="clip1"><rect x="196" y="160" height="26" width="0">
+    <animate attributeName="width" dur="24.0s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.25;0.25188;0.25375;0.25562;0.2575;0.25937;0.26125;0.26312;0.265;0.26688;0.26875;0.27063;0.2725;0.27437;0.27625;0.27813;0.28;0.28187;0.28375;0.28563;0.2875;0.28937;0.29125;0.29313;0.295;0.29688;0.29875;0.30062;0.3025;0.30438;0.30625;0.30812;0.31;0.31187;0.31375;0.31562;0.3175;0.31938;0.32125;0.48542;0.5;1" values="0;0;9;18;27;36;45;54;63;72;81;90;99;108;117;126;135;144;153;162;171;180;189;198;207;216;225;234;243;252;261;270;279;288;297;306;315;324;333;342;342;0;0"/>
+  </rect></clipPath>
+  <g opacity="0">
+    <animate attributeName="opacity" dur="24.0s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.25;0.5;1" values="0;1;0;0"/>
+    <text x="196" y="178" class="type" clip-path="url(#clip1)" textLength="342.0" lengthAdjust="spacingAndGlyphs">Warn the staff before supplies run out</text>
+    <rect y="163" width="9.0" height="20" fill="#58a6ff">
+      <animate attributeName="x" dur="24.0s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.25;0.25188;0.25375;0.25562;0.2575;0.25937;0.26125;0.26312;0.265;0.26688;0.26875;0.27063;0.2725;0.27437;0.27625;0.27813;0.28;0.28187;0.28375;0.28563;0.2875;0.28937;0.29125;0.29313;0.295;0.29688;0.29875;0.30062;0.3025;0.30438;0.30625;0.30812;0.31;0.31187;0.31375;0.31562;0.3175;0.31938;0.32125;0.48542;0.5;1" values="196;196;205;214;223;232;241;250;259;268;277;286;295;304;313;322;331;340;349;358;367;376;385;394;403;412;421;430;439;448;457;466;475;484;493;502;511;520;529;538;538;196;196"/>
+      <animate attributeName="opacity" dur="0.9s" repeatCount="indefinite" values="1;1;0;0" keyTimes="0;0.5;0.5;1" calcMode="discrete"/>
+    </rect>
+  </g>
+  <clipPath id="clip2"><rect x="196" y="160" height="26" width="0">
+    <animate attributeName="width" dur="24.0s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.5;0.50187;0.50375;0.50562;0.5075;0.50938;0.51125;0.51312;0.515;0.51687;0.51875;0.52063;0.5225;0.52438;0.52625;0.52813;0.53;0.53187;0.53375;0.53563;0.5375;0.53938;0.54125;0.54312;0.545;0.54688;0.54875;0.55063;0.5525;0.55437;0.55625;0.55812;0.56;0.56188;0.56375;0.56562;0.5675;0.56937;0.57125;0.57312;0.575;0.57688;0.57875;0.58063;0.5825;0.58437;0.58625;0.58813;0.59;0.59188;0.73542;0.75;1" values="0;0;9;18;27;36;45;54;63;72;81;90;99;108;117;126;135;144;153;162;171;180;189;198;207;216;225;234;243;252;261;270;279;288;297;306;315;324;333;342;351;360;369;378;387;396;405;414;423;432;441;441;0;0"/>
+  </rect></clipPath>
+  <g opacity="0">
+    <animate attributeName="opacity" dur="24.0s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.5;0.75;1" values="0;1;0;0"/>
+    <text x="196" y="178" class="type" clip-path="url(#clip2)" textLength="441.0" lengthAdjust="spacingAndGlyphs">Log every stock movement, so nothing goes missing</text>
+    <rect y="163" width="9.0" height="20" fill="#58a6ff">
+      <animate attributeName="x" dur="24.0s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.5;0.50187;0.50375;0.50562;0.5075;0.50938;0.51125;0.51312;0.515;0.51687;0.51875;0.52063;0.5225;0.52438;0.52625;0.52813;0.53;0.53187;0.53375;0.53563;0.5375;0.53938;0.54125;0.54312;0.545;0.54688;0.54875;0.55063;0.5525;0.55437;0.55625;0.55812;0.56;0.56188;0.56375;0.56562;0.5675;0.56937;0.57125;0.57312;0.575;0.57688;0.57875;0.58063;0.5825;0.58437;0.58625;0.58813;0.59;0.59188;0.73542;0.75;1" values="196;196;205;214;223;232;241;250;259;268;277;286;295;304;313;322;331;340;349;358;367;376;385;394;403;412;421;430;439;448;457;466;475;484;493;502;511;520;529;538;547;556;565;574;583;592;601;610;619;628;637;637;196;196"/>
+      <animate attributeName="opacity" dur="0.9s" repeatCount="indefinite" values="1;1;0;0" keyTimes="0;0.5;0.5;1" calcMode="discrete"/>
+    </rect>
+  </g>
+  <clipPath id="clip3"><rect x="196" y="160" height="26" width="0">
+    <animate attributeName="width" dur="24.0s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.75;0.75188;0.75375;0.75563;0.7575;0.75938;0.76125;0.76313;0.765;0.76688;0.76875;0.77063;0.7725;0.77438;0.77625;0.77813;0.78;0.78187;0.78375;0.78563;0.7875;0.78938;0.79125;0.79312;0.795;0.79688;0.79875;0.80063;0.8025;0.80437;0.80625;0.80812;0.81;0.81188;0.81375;0.81562;0.8175;0.81937;0.82125;0.82312;0.825;0.82687;0.82875;0.83062;0.8325;0.83437;0.83625;0.83812;0.84;0.84187;0.84375;0.84563;0.8475;0.84937;0.85125;0.85313;0.855;0.85688;0.85875;0.86063;0.8625;0.86438;0.86625;0.86813;0.87;0.87188;0.87375;0.87562;0.98542;1" values="0;0;9;18;27;36;45;54;63;72;81;90;99;108;117;126;135;144;153;162;171;180;189;198;207;216;225;234;243;252;261;270;279;288;297;306;315;324;333;342;351;360;369;378;387;396;405;414;423;432;441;450;459;468;477;486;495;504;513;522;531;540;549;558;567;576;585;594;603;603;0"/>
+  </rect></clipPath>
+  <g opacity="0">
+    <animate attributeName="opacity" dur="24.0s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.75;1" values="0;1;0"/>
+    <text x="196" y="178" class="type" clip-path="url(#clip3)" textLength="603.0" lengthAdjust="spacingAndGlyphs">Built with abstraction, inheritance, polymorphism and encapsulation</text>
+    <rect y="163" width="9.0" height="20" fill="#58a6ff">
+      <animate attributeName="x" dur="24.0s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.75;0.75188;0.75375;0.75563;0.7575;0.75938;0.76125;0.76313;0.765;0.76688;0.76875;0.77063;0.7725;0.77438;0.77625;0.77813;0.78;0.78187;0.78375;0.78563;0.7875;0.78938;0.79125;0.79312;0.795;0.79688;0.79875;0.80063;0.8025;0.80437;0.80625;0.80812;0.81;0.81188;0.81375;0.81562;0.8175;0.81937;0.82125;0.82312;0.825;0.82687;0.82875;0.83062;0.8325;0.83437;0.83625;0.83812;0.84;0.84187;0.84375;0.84563;0.8475;0.84937;0.85125;0.85313;0.855;0.85688;0.85875;0.86063;0.8625;0.86438;0.86625;0.86813;0.87;0.87188;0.87375;0.87562;0.98542;1" values="196;196;205;214;223;232;241;250;259;268;277;286;295;304;313;322;331;340;349;358;367;376;385;394;403;412;421;430;439;448;457;466;475;484;493;502;511;520;529;538;547;556;565;574;583;592;601;610;619;628;637;646;655;664;673;682;691;700;709;718;727;736;745;754;763;772;781;790;799;799;196"/>
+      <animate attributeName="opacity" dur="0.9s" repeatCount="indefinite" values="1;1;0;0" keyTimes="0;0.5;0.5;1" calcMode="discrete"/>
+    </rect>
+  </g>
+</svg>
