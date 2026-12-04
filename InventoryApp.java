@@ -56,7 +56,7 @@ public class InventoryApp {
     private void run() {
         // I-lo-load muna ang 10 sample products para pwede agad i-demo ang system.
         loadSampleData();
-        System.out.println("Welcome to Huss Huss Laundrymat! " + manager.getProductCount()
+        System.out.println("Welcome to Huss Huss Laundromat! " + manager.getProductCount()
                 + " sample products have been loaded.");
 
         // DO-WHILE LOOP: ipapakita ang menu kahit isang beses, at uulit-ulitin hangga't
@@ -74,7 +74,7 @@ public class InventoryApp {
     private void printMenu() {
         System.out.println();
         System.out.println("==============================================");
-        System.out.println("           HUSS HUSS LAUNDRYMAT");
+        System.out.println("           HUSS HUSS LAUNDROMAT");
         System.out.println("      INVENTORY MANAGEMENT SYSTEM");
         System.out.println("==============================================");
         System.out.println("  1. Add product");
@@ -133,7 +133,7 @@ public class InventoryApp {
                     historyScreen();
                     break;
                 case 0:
-                    System.out.println("\nThank you for using the Huss Huss Laundrymat Inventory System. Goodbye!");
+                    System.out.println("\nThank you for using the Huss Huss Laundromat Inventory System. Goodbye!");
                     break;
                 default:
                     System.out.println("Invalid menu option.");
